@@ -1,6 +1,6 @@
 # Hey, I'm Borislav 👋
 
-**Senior LLM Engineer** building voice AI and multi-agent systems at [Polaro](https://polaro.io) in Barcelona.
+**Senior LLM Engineer** building voice AI and multi-agent systems in Barcelona.
 
 I ship production AI — from real-time voice assistants on edge devices to compliance pipelines serving European banks. Presented [InTrends](https://intrends.me) at **Web Summit 2024** (71,500+ attendees).
 
