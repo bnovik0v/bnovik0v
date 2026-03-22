@@ -33,13 +33,6 @@ Vector DBs   Pinecone · Qdrant · ChromaDB
 Tools        Claude Code · Codex · uv
 ```
 
-## Stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=bnovik0v&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bnovik0v&layout=compact&theme=dark&hide_border=true&langs_count=8" />
-</p>
-
 ## Connect
 
 [![X](https://img.shields.io/badge/-@borislovelove-000?style=flat&logo=x&logoColor=white)](https://x.com/borislovelove)
